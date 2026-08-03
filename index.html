@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalina &amp; Tasio | Save the Date</title>
+  <meta name="description" content="Nos casamos el 17 de octubre de 2026 en Sharewood Pilar. Guardá la fecha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="frame">
+    <section id="hero" class="section hero">
+      <p class="eyebrow">¡Nos casamos!</p>
+      <h1 class="script names">Catalina &amp; Tasio</h1>
+
+      <div class="hero-video">
+        <video id="hero-video" autoplay muted playsinline>
+          <source src="assets/hero-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <p class="script save-date">Guardá la fecha</p>
+      <p class="date">17.10.2026</p>
+      <a id="add-calendar" class="btn-outline calendar-link" href="#" target="_blank" rel="noopener">
+        + Google Calendar
+      </a>
+    </section>
+
+    <section id="venue" class="section venue">
+      <h2 class="script venue-name">Sharewood Pilar</h2>
+      <p class="eyebrow">Sábado 17 de octubre de 2026</p>
+
+      <div class="collage">
+        <div class="collage-card card-savedate">
+          <p class="script savedate-title">Disfruta<br />con nosotros</p>
+          <p class="savedate-names">Catalina &amp; Tasio</p>
+        </div>
+
+        <div class="collage-card card-polaroid photo-slot"
+          data-placeholder="Foto pareja · assets/photo-couple-small.jpg">
+          <img class="photo" src="assets/photo-couple-small.jpg" alt="Catalina y Tasio" />
+        </div>
+
+        <div class="collage-card card-strip">
+          <div class="photo-strip">
+            <div class="photo-slot" data-placeholder="1"><img class="photo" src="assets/strip-1.jpg" alt="" /></div>
+            <div class="photo-slot" data-placeholder="2"><img class="photo" src="assets/strip-2.jpg" alt="" /></div>
+            <div class="photo-slot" data-placeholder="3"><img class="photo" src="assets/strip-3.jpg" alt="" /></div>
+            <div class="photo-slot" data-placeholder="4"><img class="photo" src="assets/strip-4.jpg" alt="" /></div>
+          </div>
+        </div>
+
+        <div class="collage-card card-note">
+          <p>Nos encantaría que nos acompañes en nuestra boda.<br />xx Cata &amp; Tasio</p>
+        </div>
+      </div>
+
+      <p class="venue-address">Darregueira 2010, Villa Rosa, Pilar</p>
+    </section>
+
+    <section id="countdown" class="section countdown">
+      <p class="eyebrow">Esperamos que puedas acompañarnos en...</p>
+
+      <div class="timer" id="timer">
+        <div class="unit">
+          <span id="cd-months">00</span>
+          <label>Meses</label>
+        </div>
+        <div class="unit">
+          <span id="cd-days">00</span>
+          <label>Días</label>
+        </div>
+        <div class="unit">
+          <span id="cd-hours">00</span>
+          <label>Horas</label>
+        </div>
+        <div class="unit">
+          <span id="cd-minutes">00</span>
+          <label>Min</label>
+        </div>
+        <div class="unit">
+          <span id="cd-seconds">00</span>
+          <label>Seg</label>
+        </div>
+      </div>
+
+      <p class="cta-copy">
+        Contanos si vas a poder acompañarnos.<br />
+        Hacé click abajo para confirmar asistencia.
+      </p>
+      <button id="open-details" class="btn-outline" type="button">Confirmar asistencia</button>
+    </section>
+
+    <section id="playlist" class="section playlist">
+      <h2 class="script">Armá la playlist</h2>
+      <p class="cta-copy">
+        Ayudanos a armar la música de la fiesta.<br />
+        Sumá los temas que no pueden faltar.
+      </p>
+      <!-- TODO: reemplazar PLAYLIST_URL_PLACEHOLDER por el link real de la playlist compartida (Spotify/etc). -->
+      <a
+        id="playlist-link"
+        class="btn-outline"
+        href="PLAYLIST_URL_PLACEHOLDER"
+        target="_blank"
+        rel="noopener"
+      >
+        Sumar canciones
+      </a>
+    </section>
+
+    <footer class="section footer">
+      <div class="photo-slot footer-photo-slot" data-placeholder="Foto pareja · assets/photo-couple.jpg">
+        <img class="photo footer-photo" src="assets/photo-couple.jpg" alt="Catalina y Tasio" />
+      </div>
+      <h2 class="script names">Catalina &amp; Tasio</h2>
+    </footer>
+  </main>
+
+  <div id="details" class="details-overlay" hidden>
+    <div class="details-panel">
+      <button id="go-back" class="go-back" type="button">&larr; Volver</button>
+      <h2 class="script">RSVP</h2>
+      <p class="details-copy">
+        Nos encantaría que seas parte de nuestra celebración. Contanos si vas
+        a poder acompañarnos y si tenés alguna restricción alimentaria.
+      </p>
+      <p class="rsvp-by">Por favor respondé antes del 17 de septiembre de 2026</p>
+
+      <form id="details-form" novalidate>
+        <label>
+          Nombre y apellido*
+          <input type="text" name="nombre" required autocomplete="name" />
+        </label>
+        <label>
+          Nro de teléfono*
+          <input type="tel" name="telefono" required autocomplete="tel" />
+        </label>
+        <fieldset class="dietary">
+          <legend>¿Alguna restricción alimentaria?</legend>
+          <label class="checkbox">
+            <input type="checkbox" name="celiaco" value="si" />
+            Celíaco/a
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="vegano" value="si" />
+            Vegano/a
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="vegetariano" value="si" />
+            Vegetariano/a
+          </label>
+        </fieldset>
+        <button type="submit" class="btn-solid">Enviar</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

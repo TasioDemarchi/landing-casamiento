@@ -1,0 +1,6 @@
+# Reference material only — not used by the site itself
+WhatsApp Video*.mp4
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
