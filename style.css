@@ -342,6 +342,69 @@ body {
   background: var(--cream);
 }
 
+/* Gift / alias */
+
+.alias-list {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.alias-item {
+  border-bottom: 1px solid var(--border);
+  padding: 0 0 0.9rem;
+  text-align: left;
+}
+
+.alias-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.alias-label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream-dim);
+  margin-bottom: 0.5rem;
+}
+
+.alias-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.alias-value {
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  word-break: break-word;
+}
+
+.copy-btn {
+  flex-shrink: 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: none;
+  color: var(--cream-dim);
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 0;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.copy-btn:hover {
+  color: var(--cream);
+}
+
 /* Footer */
 
 .footer {

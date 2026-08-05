@@ -44,6 +44,15 @@ reemplazar por el link real de la playlist compartida (Spotify, etc). Buscá
 `PLAYLIST_URL_PLACEHOLDER` en [`index.html`](index.html) (atributo `href` del
 link con id `playlist-link`) y reemplazalo por la URL real.
 
+## Alias para regalos
+
+La sección "¿Querés hacernos un regalo?" tiene dos placeholders para
+reemplazar por los alias reales (cada uno tiene un botón "Copiar" que copia
+el texto tal cual está). Buscá en [`index.html`](index.html):
+
+- `ALIAS_ARS_PLACEHOLDER` — alias en pesos argentinos.
+- `ALIAS_USD_PLACEHOLDER` — alias en dólares.
+
 ## Conectar el formulario a Google Sheets
 
 El formulario de RSVP (nombre, teléfono y restricciones alimentarias) guarda

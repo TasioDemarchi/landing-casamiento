@@ -71,6 +71,25 @@ document.querySelectorAll(".photo-slot .photo").forEach((img) => {
   });
 });
 
+// Gift alias "Copiar" buttons
+document.querySelectorAll(".copy-btn").forEach((btn) => {
+  const target = document.getElementById(btn.dataset.copyTarget);
+  const originalLabel = btn.textContent;
+
+  btn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(target.textContent.trim());
+    } catch (err) {
+      console.error("No se pudo copiar el alias:", err);
+      return;
+    }
+    btn.textContent = "¡Copiado!";
+    setTimeout(() => {
+      btn.textContent = originalLabel;
+    }, 1500);
+  });
+});
+
 // Details overlay open/close
 const detailsOverlay = document.getElementById("details");
 const openDetailsBtn = document.getElementById("open-details");
