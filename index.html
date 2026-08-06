@@ -16,7 +16,7 @@
 <body>
   <main class="frame">
     <section id="hero" class="section hero">
-      <p class="eyebrow">¡Nos casamos!</p>
+      <p class="eyebrow">¡Ya falta muy poquito!</p>
       <h1 class="script names">Catalina &amp; Tasio</h1>
 
       <div class="hero-video">
@@ -27,9 +27,6 @@
 
       <p class="script save-date">Guardá la fecha</p>
       <p class="date">17.10.2026</p>
-      <a id="add-calendar" class="btn-outline calendar-link" href="#" target="_blank" rel="noopener">
-        + Google Calendar
-      </a>
     </section>
 
     <section id="venue" class="section venue">
@@ -63,6 +60,11 @@
       </div>
 
       <p class="venue-address">Darregueira 2010, Villa Rosa, Pilar</p>
+      <a class="subtle-link"
+        href="https://www.google.com/maps/search/?api=1&query=Sharewood+Pilar%2C+Darregueira+2010%2C+Villa+Rosa%2C+Pilar%2C+Buenos+Aires"
+        target="_blank" rel="noopener">
+        Cómo llegar
+      </a>
     </section>
 
 
@@ -81,29 +83,37 @@
     </section>
 
     <section id="gift" class="section gift">
-      <h2 class="script">¿Querés hacernos un regalo?</h2>
+      <h2 class="script">Regalo para los novios</h2>
       <p class="cta-copy">
-        Tu presencia ya es un montón, pero si querés colaborar con nuestra
-        luna de miel, te dejamos nuestros alias.
+        Si querés hacernos un regalo, te dejamos nuestros datos bancarios.
+        <strong>¡Gracias!</strong>
       </p>
 
-      <div class="alias-list">
-        <div class="alias-item">
-          <span class="alias-label">Pesos argentinos (ARS) | Brubank
-          </span>
-          <div class="alias-row">
-            <!-- TODO: reemplazar ALIAS_ARS_PLACEHOLDER por el alias real en pesos. -->
-            <span class="alias-value" id="alias-ars">PochisArs</span>
-            <button type="button" class="copy-btn" data-copy-target="alias-ars">Copiar</button>
-          </div>
-        </div>
-        <div class="alias-item">
-          <span class="alias-label">Dólares (USD) | Brubank</span>
-          <div class="alias-row">
-            <!-- TODO: reemplazar ALIAS_USD_PLACEHOLDER por el alias real en dólares. -->
-            <span class="alias-value" id="alias-usd">PochisUsd</span>
+      <div class="bank-list">
+        <div class="bank-account">
+          <p class="bank-heading">Cuenta Brubank, Dólares.</p>
+          <!-- <p class="bank-field"><span class="field-label">Titular:</span> Catalina Arana</p> -->
+          <p class="bank-field">
+            <span class="field-label">Alias:</span>
+            <span id="alias-usd">pochisusd</span>
             <button type="button" class="copy-btn" data-copy-target="alias-usd">Copiar</button>
-          </div>
+          </p>
+          <p class="bank-field"><span class="field-label">CBU:</span> 1430001714041620350026</p>
+          <p class="bank-field"><span class="field-label">CUIL/CUIT:</span> 27-41664547-2</p>
+          <p class="bank-field"><span class="field-label">Cuenta:</span> 1404162035002</p>
+        </div>
+
+        <div class="bank-account">
+          <p class="bank-heading">Cuenta Brubank, Pesos:</p>
+          <!-- <p class="bank-field"><span class="field-label">Titular:</span> Catalina Arana</p> -->
+          <p class="bank-field">
+            <span class="field-label">Alias:</span>
+            <span id="alias-ars">pochisars</span>
+            <button type="button" class="copy-btn" data-copy-target="alias-ars">Copiar</button>
+          </p>
+          <p class="bank-field"><span class="field-label">CBU:</span> 1430001713041620350018</p>
+          <p class="bank-field"><span class="field-label">CUIL/CUIT:</span> 27-41664547-2</p>
+          <p class="bank-field"><span class="field-label">Cuenta:</span> 1304162035001</p>
         </div>
       </div>
     </section>
@@ -140,6 +150,9 @@
         Confirmanos si venís y dejá que nosotros nos ocupemos del resto.
       </p>
       <button id="open-details" class="btn-outline" type="button">Confirmar asistencia</button>
+      <a class="subtle-link" href="https://pin.it/Jh8Af8EZ9" target="_blank" rel="noopener">
+        Ver tablero de dress code
+      </a>
     </section>
 
     <footer class="section footer">

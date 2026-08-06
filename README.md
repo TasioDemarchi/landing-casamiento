@@ -82,6 +82,6 @@ Sheet — vas a ver un warning en la consola recordándotelo.
   footer y el overlay de RSVP con el formulario.
 - `style.css` — paleta bordó/crema y tipografías (Alex Brush para script,
   Montserrat para el resto), extraídas del video de referencia.
-- `script.js` — countdown en vivo hacia el 17/10/2026, link a Google
-  Calendar, apertura/cierre del overlay de RSVP, y el submit del formulario.
+- `script.js` — countdown en vivo hacia el 17/10/2026, apertura/cierre del
+  overlay de RSVP, el submit del formulario y el copiado de alias.
 - `google-apps-script.gs` — código para pegar en Apps Script (ver arriba).

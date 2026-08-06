@@ -5,25 +5,6 @@ const GAS_URL =
   "https://script.google.com/macros/s/AKfycbxewtG2MrztNjQPiHGl3Ugr8hDeK3fJeHEFA-hIDvUmv0w-BGrlXBEr7LYsQyZYpvNFHg/exec";
 
 const WEDDING_DATE = new Date("2026-10-17T19:00:00-03:00");
-const WEDDING_END_DATE = new Date(WEDDING_DATE.getTime() + 6 * 60 * 60 * 1000);
-const WEDDING_LOCATION = "Sharewood Pilar, Darregueira 2010, Villa Rosa, Pilar, Buenos Aires";
-
-function toGCalDate(date) {
-  return date.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
-}
-
-function buildGoogleCalendarUrl() {
-  const params = new URLSearchParams({
-    action: "TEMPLATE",
-    text: "Catalina & Tasio - Casamiento",
-    dates: `${toGCalDate(WEDDING_DATE)}/${toGCalDate(WEDDING_END_DATE)}`,
-    details: "¡Nos casamos! Te esperamos para celebrar con nosotros.",
-    location: WEDDING_LOCATION,
-  });
-  return `https://calendar.google.com/calendar/render?${params.toString()}`;
-}
-
-document.getElementById("add-calendar").href = buildGoogleCalendarUrl();
 
 function getTimeRemaining(target) {
   const now = new Date();
