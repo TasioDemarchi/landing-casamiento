@@ -274,6 +274,11 @@ body {
   color: var(--cream);
 }
 
+#playlist h2,
+#gift h2 {
+  font-size: 2.5rem;
+}
+
 /* Countdown */
 
 .timer {
@@ -359,6 +364,10 @@ body {
 
 /* Gift / bank details */
 
+.gift h2 {
+  margin: 0 0 1.25rem;
+}
+
 .gift-icon {
   width: 48px;
   height: 48px;
@@ -372,8 +381,10 @@ body {
 }
 
 .gift .cta-copy strong {
+  display: inline-block;
+  margin-top: 0.5rem;
   color: var(--cream);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .bank-list {
