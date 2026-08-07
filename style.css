@@ -258,8 +258,10 @@ body {
 }
 
 .subtle-link {
-  display: inline-block;
-  margin-top: 5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1.25rem;
   font-family: "Montserrat", sans-serif;
   font-size: 0.65rem;
   letter-spacing: 0.1em;
@@ -290,6 +292,17 @@ body {
 .section-icon svg {
   width: 100%;
   height: 100%;
+}
+
+.dresscode-icon {
+  width: 32px;
+  height: 32px;
+  margin-top: 2.5rem;
+  color: var(--cream-dim);
+}
+
+.dresscode-icon+.subtle-link {
+  margin-top: 0;
 }
 
 /* Countdown */
